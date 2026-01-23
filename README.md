@@ -41,10 +41,10 @@
 ###
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/douglas-salustrino-de-oliveira-41bb65238/" target="_blank">
+  <a href="https://www.linkedin.com/in/stefane-moraes-castoldi/" target="_blank">
     <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="74" height="50" alt="linkedin logo"  />
   </a>
-  <a href="mailto:douglas.salustrino.oliveira@gmail.com" target="_blank">
+  <a href="mailto:stefanecastoldi@gmail.com" target="_blank">
     <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="74" height="50" alt="gmail logo"  />
   </a>
 </div>
