@@ -27,6 +27,10 @@
   <img width="24" />
   <img src="https://skillicons.dev/icons?i=mysql" height="50" alt="mysql logo"  />
   <img width="24" />
+  <img src="https://skillicons.dev/icons?i=mysql" height="50" alt="r logo"  />
+  <img width="24" />
+  <img src="https://skillicons.dev/icons?i=mysql" height="50" alt="latex logo"  />
+  <img width="24" />
 </div>
 
 ###
