@@ -25,11 +25,11 @@
 <div align="center">
   <img src="https://skillicons.dev/icons?i=py" height="50" alt="python logo"  />
   <img width="24" />
+  <img src="https://skillicons.dev/icons?i=r" height="50" alt="r logo"  />
+  <img width="24" />
   <img src="https://skillicons.dev/icons?i=mysql" height="50" alt="mysql logo"  />
   <img width="24" />
-  <img src="https://skillicons.dev/icons?i=mysql" height="50" alt="r logo"  />
-  <img width="24" />
-  <img src="https://skillicons.dev/icons?i=mysql" height="50" alt="latex logo"  />
+  <img src="https://skillicons.dev/icons?i=latex" height="50" alt="latex logo"  />
   <img width="24" />
 </div>
 
