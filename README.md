@@ -3,11 +3,11 @@
 [![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=48C9B0&size=35&center=true&vCenter=true&width=1000&lines=Douglas+S.+Oliveira/Oli;Desenvolvedor+front+end+:%29)](https://git.io/typing-svg)
 
 <div align="center">  
-  <img width="49%" height="195px" src="https://github-readme-stats.vercel.app/api?username=OLi-byte&show_icons=true&count_private=true&hide_border=true&title_color=48C9B0&icon_color=48C9B0&text_color=c9d1d9&bg_color=0d1117" alt="Stefane Moraes Castoldi stats" /> 
-  <img width="41%" height="195px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=OLi-byte&layout=compact&hide_border=true&title_color=48C9B0&text_color=48C9B0&bg_color=0d1117" />
+  <img width="49%" height="195px" src="https://github-readme-stats.vercel.app/api?username=Tefmath&show_icons=true&count_private=true&hide_border=true&title_color=48C9B0&icon_color=48C9B0&text_color=c9d1d9&bg_color=0d1117" alt="Stefane Moraes Castoldi stats" /> 
+  <img width="41%" height="195px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tefmath&layout=compact&hide_border=true&title_color=48C9B0&text_color=48C9B0&bg_color=0d1117" />
 </div>
 
-[![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=OLi-byte&bg_color=0d1117&color=48C9B0&line=73C6B6&point=73C6B6&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+[![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Tefmath&bg_color=0d1117&color=48C9B0&line=73C6B6&point=73C6B6&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
 <h1 align="left">Olá, me chamo Stefane, mas pode me chamar de Tef!</h1>
 
@@ -47,7 +47,7 @@
 
 ###
 
-<img src="https://raw.githubusercontent.com/OLi-byte/OLi-byte/output/snake.svg" alt="Snake animation" />
+<img src="https://raw.githubusercontent.com/Tefmath/Tefmath/output/snake.svg" alt="Snake animation" />
 
 ###
 
