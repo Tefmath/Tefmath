@@ -1,4 +1,4 @@
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=48C9B0&height=120&section=header&text=Bem+vindo&fontColor=fff"/>
+<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=48C9B0&height=120&section=header&text=Bem+vindo!&fontColor=fff"/>
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=48C9B0&size=35&center=true&vCenter=true&width=1000&lines=Douglas+S.+Oliveira/Oli;Desenvolvedor+front+end+:%29)](https://git.io/typing-svg)
 
@@ -9,11 +9,11 @@
 
 [![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=OLi-byte&bg_color=0d1117&color=48C9B0&line=73C6B6&point=73C6B6&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
-<h1 align="left">Olá, me chamo Douglas, mas pode me chamar de Oli 🦉</h1>
+<h1 align="left">Olá, me chamo Stefane, mas pode me chamar de Tef!</h1>
 
 ###
 
-<h2 align="left">🖥️ Sou programador full stack, focado em JavaScript. <br><br>📖 Atualmente, estou estudando na UFRJ, cursando Ciência da Computação.</h2>
+<h2 align="left">🖥️ Pretendo me especializar em análise de dados. <br><br>📖 Atualmente, estou estudando na UFRJ, cursando Estatística.</h2>
 
 ###
 
@@ -23,25 +23,10 @@
 ###
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=react" height="50" alt="react logo"  />
-  <img width="24" />
-  <img src="https://skillicons.dev/icons?i=js" height="50" alt="javascript logo"  />
-  <img width="24" />
-  <img src="https://skillicons.dev/icons?i=ts" height="50" alt="typescript logo"  />
-  <img width="24" />
   <img src="https://skillicons.dev/icons?i=py" height="50" alt="python logo"  />
-  <img width="24" />
-  <img src="https://skillicons.dev/icons?i=django" height="50" alt="django logo"  />
-  <img width="24" />
-  <img src="https://skillicons.dev/icons?i=aws" height="50" alt="amazonwebservices logo"  />
   <img width="24" />
   <img src="https://skillicons.dev/icons?i=mysql" height="50" alt="mysql logo"  />
   <img width="24" />
-  <img src="https://skillicons.dev/icons?i=docker" height="50" alt="docker logo"  />
-  <img width="24" />
-  <img src="https://skillicons.dev/icons?i=cs" height="50" alt="csharp logo"  />
-  <img width="24" />
-  <img src="https://skillicons.dev/icons?i=c" height="50" alt="c logo"  />
 </div>
 
 ###
